@@ -4,6 +4,7 @@ import { useTranslations } from "next-intl";
 import { motion } from "framer-motion";
 import dynamic from "next/dynamic";
 import { Button } from "@/components/ui/button";
+import { MobileDoor } from "./mobile-door";
 
 // Dynamic import with no SSR for the 3D scene
 const DoorScene = dynamic(
@@ -16,7 +17,7 @@ export function Hero() {
 
   return (
     <section className="relative min-h-screen w-full bg-background">
-      <div className="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col lg:flex-row items-center justify-center min-h-screen gap-8 lg:gap-12">
+      <div className="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col lg:flex-row items-center justify-center min-h-screen gap-2 lg:gap-12">
         {/* Text — left side on desktop, below on mobile */}
         <div className="order-2 lg:order-1 flex-1 flex flex-col items-center lg:items-start text-center lg:text-left pt-8 lg:pt-0">
           <motion.h1
@@ -56,14 +57,24 @@ export function Hero() {
           </motion.div>
         </div>
 
-        {/* 3D Door — right side on desktop, top on mobile */}
+        {/* 3D Door — desktop only */}
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 1, delay: 0.3, ease: "easeOut" }}
-          className="order-1 lg:order-2 flex-1 w-screen -mx-6 lg:mx-0 lg:w-full h-[70vh] lg:h-[85vh]"
+          className="hidden lg:block order-2 flex-1 w-full h-[85vh]"
         >
           <DoorScene />
+        </motion.div>
+
+        {/* CSS Door — mobile only */}
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: 1, delay: 0.3, ease: "easeOut" }}
+          className="lg:hidden order-1 w-full h-[60vh]"
+        >
+          <MobileDoor />
         </motion.div>
       </div>
     </section>

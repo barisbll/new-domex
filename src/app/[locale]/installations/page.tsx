@@ -6,7 +6,7 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 import { Lightbox } from "@/components/gallery/lightbox";
 
-const images = Array.from({ length: 24 }, (_, i) => `/images/installations/realisation_${i + 1}.jpeg`);
+const images = Array.from({ length: 44 }, (_, i) => `/images/installations/realisation_${i + 1}.jpeg`);
 
 export default function InstallationsPage() {
   const t = useTranslations("installations");
