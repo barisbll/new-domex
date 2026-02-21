@@ -1,5 +1,9 @@
 import { setRequestLocale } from "next-intl/server";
 import { Hero } from "@/components/home/hero";
+import { ProductCategories } from "@/components/home/product-categories";
+import { FeaturedInstallations } from "@/components/home/featured-installations";
+import { CallToAction } from "@/components/home/call-to-action";
+import { PartnersBar } from "@/components/home/partners-bar";
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -12,10 +16,10 @@ export default async function HomePage({ params }: Props) {
   return (
     <>
       <Hero />
-      {/* More sections will be added in Task 8 */}
-      <section className="h-screen flex items-center justify-center">
-        <p className="text-text-secondary">More content coming soon...</p>
-      </section>
+      <ProductCategories />
+      <FeaturedInstallations />
+      <CallToAction />
+      <PartnersBar />
     </>
   );
 }
