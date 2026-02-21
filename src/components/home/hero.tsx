@@ -21,8 +21,8 @@ export function Hero() {
         <DoorScene />
       </div>
 
-      {/* Gradient overlay for text readability */}
-      <div className="absolute inset-0 bg-gradient-to-b from-background/60 via-transparent to-background/80 pointer-events-none" />
+      {/* Subtle gradient overlay for text readability */}
+      <div className="absolute inset-0 bg-gradient-to-b from-background/70 via-transparent to-background/80 pointer-events-none" />
 
       {/* Content Overlay */}
       <div className="relative z-10 flex flex-col items-center justify-center h-full px-6 text-center pointer-events-none">
@@ -30,7 +30,7 @@ export function Hero() {
           initial={{ opacity: 0, letterSpacing: "0.3em" }}
           animate={{ opacity: 1, letterSpacing: "0.15em" }}
           transition={{ duration: 1.2, ease: "easeOut" }}
-          className="text-5xl md:text-7xl lg:text-8xl font-light text-primary"
+          className="text-5xl md:text-7xl lg:text-8xl font-light text-primary drop-shadow-[0_1px_2px_rgba(255,255,255,0.8)]"
         >
           DOMEX
         </motion.h1>

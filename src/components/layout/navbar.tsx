@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { useTranslations } from "next-intl";
+import { useTranslations, useLocale } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import { LanguageSwitcher } from "./language-switcher";
@@ -19,6 +19,8 @@ const navItems = [
 
 export function Navbar() {
   const t = useTranslations("nav");
+  const locale = useLocale();
+  const isPl = locale === "pl";
   const [scrolled, setScrolled] = useState(false);
   const [hidden, setHidden] = useState(false);
   const [lastScrollY, setLastScrollY] = useState(0);
@@ -55,12 +57,12 @@ export function Navbar() {
             </Link>
 
             {/* Desktop Nav */}
-            <div className="hidden lg:flex items-center gap-6">
+            <div className={`hidden lg:flex items-center ${isPl ? "gap-3" : "gap-6"}`}>
               {navItems.map((item) => (
                 <Link
                   key={item.key}
                   href={item.href}
-                  className="text-sm font-medium text-primary/80 hover:text-accent transition-colors"
+                  className={`${isPl ? "text-xs" : "text-sm"} font-medium text-primary/80 hover:text-accent transition-colors whitespace-nowrap`}
                 >
                   {t(item.key)}
                 </Link>

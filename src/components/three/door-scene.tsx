@@ -1,6 +1,6 @@
 "use client";
 
-import { Suspense, useRef, useEffect, useState } from "react";
+import { Suspense, useRef, useEffect, useState, useCallback } from "react";
 import { Canvas, useFrame } from "@react-three/fiber";
 import { DoorModel } from "./door-model";
 
@@ -27,14 +27,20 @@ function CameraRig() {
   return null;
 }
 
-function Scene({ openAmount }: { openAmount: number }) {
+function Scene({ openAmount, onDoorClick }: { openAmount: number; onDoorClick: () => void }) {
   return (
     <>
-      <ambientLight intensity={0.3} />
-      <directionalLight position={[5, 5, 5]} intensity={0.8} castShadow />
-      <directionalLight position={[-3, 3, 2]} intensity={0.3} color="#FFE4B5" />
+      <ambientLight intensity={0.6} />
+      <directionalLight
+        position={[5, 5, 5]}
+        intensity={1.0}
+        castShadow
+        shadow-mapSize-width={1024}
+        shadow-mapSize-height={1024}
+      />
+      <directionalLight position={[-3, 3, 2]} intensity={0.4} color="#FFE4B5" />
       <CameraRig />
-      <DoorModel openAmount={openAmount} />
+      <DoorModel openAmount={openAmount} onDoorClick={onDoorClick} />
       {/* Floor */}
       <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -2, 0]} receiveShadow>
         <planeGeometry args={[20, 20]} />
@@ -46,36 +52,39 @@ function Scene({ openAmount }: { openAmount: number }) {
 
 export function DoorScene() {
   const [openAmount, setOpenAmount] = useState(0);
+  const [isOpen, setIsOpen] = useState(false);
 
+  const handleDoorClick = useCallback(() => {
+    setIsOpen((prev) => !prev);
+  }, []);
+
+  // Animate openAmount toward target based on isOpen state
   useEffect(() => {
-    const handleScroll = () => {
-      const scrollY = window.scrollY;
-      const viewportHeight = window.innerHeight;
-      // Open from 0 to 1 over the first viewport height of scrolling
-      const progress = Math.min(scrollY / viewportHeight, 1);
-      setOpenAmount(progress);
+    const target = isOpen ? 1 : 0;
+    let animFrame: number;
+
+    const animate = () => {
+      setOpenAmount((prev) => {
+        const diff = target - prev;
+        if (Math.abs(diff) < 0.005) return target;
+        animFrame = requestAnimationFrame(animate);
+        return prev + diff * 0.06;
+      });
     };
 
-    window.addEventListener("scroll", handleScroll, { passive: true });
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
-
-  // Auto-open slightly on load (inviting peek)
-  useEffect(() => {
-    const timer = setTimeout(() => {
-      setOpenAmount((prev) => Math.max(prev, 0.05));
-    }, 500);
-    return () => clearTimeout(timer);
-  }, []);
+    animFrame = requestAnimationFrame(animate);
+    return () => cancelAnimationFrame(animFrame);
+  }, [isOpen]);
 
   return (
     <Canvas
       camera={{ position: [0, 0.5, 6], fov: 45 }}
       style={{ width: "100%", height: "100%" }}
-      gl={{ antialias: true, alpha: true }}
+      gl={{ antialias: true, alpha: false }}
+      onCreated={({ gl }) => gl.setClearColor("#FAFAF8")}
     >
       <Suspense fallback={null}>
-        <Scene openAmount={openAmount} />
+        <Scene openAmount={openAmount} onDoorClick={handleDoorClick} />
       </Suspense>
     </Canvas>
   );
