@@ -1,0 +1,128 @@
+{
+  "nav": {
+    "home": "Strona Główna",
+    "insideDoors": "Drzwi Wewnątrzklatkowe",
+    "roomDoors": "Drzwi Pokojowe",
+    "steelDoors": "Drzwi Stalowe",
+    "stalDoors": "Drzwi Wewnątrzklatkowe z Listwą",
+    "installations": "Realizacje",
+    "about": "O Nas",
+    "contact": "Kontakt"
+  },
+  "home": {
+    "hero": {
+      "title": "Drzwi, które Cię wyróżnią",
+      "subtitle": "Zainwestuj w styl i bezpieczeństwo z naszymi nowoczesnymi rozwiązaniami dla Twojego domu",
+      "cta": "Zobacz nasze drzwi"
+    },
+    "categories": {
+      "title": "Nasza Oferta",
+      "insideDoors": "Drzwi Wewnątrzklatkowe",
+      "roomDoors": "Drzwi Pokojowe",
+      "steelDoors": "Drzwi Stalowe",
+      "stalDoors": "Drzwi z Listwą"
+    },
+    "installations": {
+      "title": "Nasze Realizacje",
+      "viewAll": "Zobacz wszystkie"
+    },
+    "callUs": {
+      "title": "Zadzwoń Teraz",
+      "subtitle": "Zadzwoń do nas, aby usunąć swoje drzwi lub dokonać naprawy!"
+    },
+    "contactForm": {
+      "title": "Masz pytania? Napisz do nas!",
+      "name": "Imię",
+      "namePlaceholder": "Twoje imię",
+      "email": "Email",
+      "emailPlaceholder": "Twój email",
+      "subject": "Tytuł",
+      "subjectPlaceholder": "Tytuł wiadomości",
+      "message": "Wiadomość",
+      "messagePlaceholder": "Twoja wiadomość",
+      "send": "Wyślij",
+      "errorRequired": "Wszystkie pola są wymagane!",
+      "errorEmail": "Proszę wprowadzić prawidłowy adres e-mail."
+    },
+    "partners": {
+      "title": "Nasi Partnerzy"
+    }
+  },
+  "insideDoors": {
+    "title": "Drzwi Wewnątrzklatkowe",
+    "durability": {
+      "title": "Trwałość i Elegancja",
+      "description": "Nasze drzwi wewnątrzklatkowe to idealne połączenie solidności i estetyki. Dzięki zastosowaniu najwyższej jakości materiałów, gwarantujemy drzwi, które będą nie tylko trwałe, ale także dodadzą elegancji każdemu wnętrzu. Ich staranne wykonanie sprawia, że są idealnym wyborem zarówno do domów, jak i przestrzeni biurowych."
+    },
+    "functionality": {
+      "title": "Funkcjonalność i Bezpieczeństwo",
+      "description": "Oferowane przez nas drzwi wewnątrzklatkowe zapewniają nie tylko estetyczny wygląd, ale również wysoką funkcjonalność i bezpieczeństwo. Dostępne są w różnych wariantach, w tym modele antywłamaniowe oraz dźwiękoszczelne, co czyni je doskonałym wyborem dla osób, które cenią sobie spokój i bezpieczeństwo."
+    },
+    "contactCta": "Zapytaj o te drzwi"
+  },
+  "roomDoors": {
+    "title": "Drzwi Pokojowe",
+    "domex": {
+      "title": "Drzwi pokojowe Domex",
+      "description": "W Domex oferujemy szeroki wybór drzwi pokojowych, które doskonale komponują się z różnymi stylami aranżacji wnętrz. Niezależnie od tego, czy szukasz nowoczesnych rozwiązań, klasycznej elegancji, czy minimalistycznej prostoty, znajdziesz u nas produkt idealnie dopasowany do swoich potrzeb. Wykorzystujemy materiały najwyższej jakości, co gwarantuje trwałość oraz estetykę."
+    },
+    "mission": {
+      "title": "Nasza misja",
+      "description": "Misją Domex jest dostarczanie drzwi najwyższej jakości oraz kompleksowa obsługa naszych klientów. Dbamy o to, aby każda decyzja o zakupie drzwi pokojowych była dla Ciebie pewna i komfortowa. Oferujemy także profesjonalny montaż, a nasz zespół fachowców jest gotów sprostać nawet najbardziej wymagającym oczekiwaniom."
+    },
+    "catalog": {
+      "title": "Katalog drzwi firmy Artus",
+      "openCatalog": "Otwórz katalog"
+    }
+  },
+  "steelDoors": {
+    "title": "Drzwi Stalowe",
+    "home": {
+      "title": "Drzwi stalowe do Domu",
+      "description1": "Nasze drzwi stalowe to doskonałe połączenie funkcjonalności, estetyki i najwyższego poziomu bezpieczeństwa, spełniające rygorystyczne normy branżowe.",
+      "description2": "W Domex stawiamy na trwałość i niezawodność. Nasze drzwi stalowe są wykonane z najwyższej jakości stali, co zapewnia nie tylko elegancki wygląd, ale także długotrwałą wytrzymałość. Oferujemy możliwość personalizacji koloru, rozmiaru oraz dodatkowych opcji, aby drzwi idealnie odpowiadały Twoim potrzebom."
+    },
+    "quality": {
+      "description": "Przekonaj się, dlaczego nasze drzwi stalowe zyskały uznanie klientów. Skorzystaj z naszego doświadczenia, profesjonalnej obsługi i szerokiej oferty, aby poprawić funkcjonalność, estetykę i bezpieczeństwo swojego domu. Skontaktuj się z nami już dziś, a nasi specjaliści pomogą Ci wybrać idealne drzwi dopasowane do Twoich oczekiwań."
+    },
+    "catalog": {
+      "title": "Katalog drzwi firmy Stalprodukt",
+      "openCatalog": "Otwórz katalog"
+    }
+  },
+  "stalDoors": {
+    "title": "Drzwi Wewnątrzklatkowe z Listwą"
+  },
+  "installations": {
+    "title": "Nasze Realizacje"
+  },
+  "about": {
+    "title": "Kim Jesteśmy?",
+    "paragraph1": "Domex to polska firma z wieloletnim doświadczeniem w sprzedaży i montażu drzwi. Od samego początku naszym celem było dostarczanie najwyższej jakości produktów, które nie tylko spełniają, ale i przewyższają oczekiwania naszych klientów. Dbamy o to, aby nasze drzwi były zarówno estetyczne, jak i funkcjonalne, bo wierzymy, że każdy dom zasługuje na solidne i piękne wejście.",
+    "paragraph2": "Naszą siłą są ludzie – zespół doświadczonych specjalistów, którzy z pasją i zaangażowaniem podchodzą do każdego projektu. Bez względu na to, czy potrzebujesz klasycznych, nowoczesnych, czy też bardziej niestandardowych rozwiązań, zawsze znajdziesz u nas coś dla siebie. Oferujemy profesjonalne doradztwo, dzięki czemu łatwiej podejmiesz decyzję o wyborze idealnych drzwi.",
+    "paragraph3": "W Domex wierzymy, że drzwi to nie tylko element wyposażenia domu – to także symbol bezpieczeństwa, komfortu i stylu. Dlatego dokładamy wszelkich starań, aby nasza oferta odpowiadała na potrzeby zarówno indywidualnych klientów, jak i firm. Zaufaj nam, a stworzymy dla Ciebie przestrzeń, w której poczujesz się jak w domu."
+  },
+  "contact": {
+    "title": "Kontakt"
+  },
+  "footer": {
+    "products": "Produkty",
+    "company": "Firma",
+    "partners": "Nasi partnerzy"
+  },
+  "common": {
+    "productNotFound": "Produkt nie został znaleziony.",
+    "phone": "+48 664 738 745",
+    "email": "robert-kiscinski@wp.pl"
+  },
+  "variants": {
+    "white": "Biały",
+    "goldenOak": "Dąb Złoty",
+    "ash": "Jesion",
+    "alder": "Olcha",
+    "walnut": "Orzech",
+    "darkWalnut": "Orzech Ciemny",
+    "wenge": "Wenge",
+    "cherry": "Wiśnia"
+  }
+}

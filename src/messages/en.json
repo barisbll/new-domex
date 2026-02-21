@@ -1,0 +1,128 @@
+{
+  "nav": {
+    "home": "Home",
+    "insideDoors": "Inside Doors",
+    "roomDoors": "Room Doors",
+    "steelDoors": "Steel Doors",
+    "stalDoors": "Doors with Slats",
+    "installations": "Projects",
+    "about": "About Us",
+    "contact": "Contact"
+  },
+  "home": {
+    "hero": {
+      "title": "Doors That Make You Stand Out",
+      "subtitle": "Invest in style and security with our modern solutions for your home",
+      "cta": "Explore our doors"
+    },
+    "categories": {
+      "title": "Our Offer",
+      "insideDoors": "Inside Doors",
+      "roomDoors": "Room Doors",
+      "steelDoors": "Steel Doors",
+      "stalDoors": "Doors with Slats"
+    },
+    "installations": {
+      "title": "Our Projects",
+      "viewAll": "View all"
+    },
+    "callUs": {
+      "title": "Call Now",
+      "subtitle": "Call us to replace your doors or schedule a repair!"
+    },
+    "contactForm": {
+      "title": "Have questions? Write to us!",
+      "name": "Name",
+      "namePlaceholder": "Your name",
+      "email": "Email",
+      "emailPlaceholder": "Your email",
+      "subject": "Subject",
+      "subjectPlaceholder": "Message subject",
+      "message": "Message",
+      "messagePlaceholder": "Your message",
+      "send": "Send",
+      "errorRequired": "All fields are required!",
+      "errorEmail": "Please enter a valid email address."
+    },
+    "partners": {
+      "title": "Our Partners"
+    }
+  },
+  "insideDoors": {
+    "title": "Inside Doors",
+    "durability": {
+      "title": "Durability and Elegance",
+      "description": "Our inside doors are a perfect combination of durability and aesthetics. By using the highest quality materials, we guarantee doors that will not only be durable but also add elegance to any interior. Their careful craftsmanship makes them an ideal choice for both homes and office spaces."
+    },
+    "functionality": {
+      "title": "Functionality and Security",
+      "description": "Our inside doors provide not only an aesthetic appearance but also high functionality and security. They are available in various versions, including anti-burglary and soundproof models, making them an excellent choice for people who value peace and security."
+    },
+    "contactCta": "Ask about these doors"
+  },
+  "roomDoors": {
+    "title": "Room Doors",
+    "domex": {
+      "title": "Domex Room Doors",
+      "description": "At Domex, we offer a wide selection of room doors that fit perfectly with various interior design styles. Whether you are looking for modern solutions, classical elegance, or minimalist simplicity, you will find a product perfectly tailored to your needs. We use the highest quality materials, which guarantees durability and aesthetics."
+    },
+    "mission": {
+      "title": "Our Mission",
+      "description": "Domex's mission is to provide the highest quality doors and comprehensive customer service. We ensure that every decision to buy room doors is certain and comfortable for you. We also offer professional installation, and our team of specialists is ready to meet even the most demanding expectations."
+    },
+    "catalog": {
+      "title": "Artus Door Catalog",
+      "openCatalog": "Open catalog"
+    }
+  },
+  "steelDoors": {
+    "title": "Steel Doors",
+    "home": {
+      "title": "Steel Doors for Your Home",
+      "description1": "Our steel doors are a perfect combination of functionality, aesthetics and the highest level of security, meeting rigorous industry standards.",
+      "description2": "At Domex, we focus on durability and reliability. Our steel doors are made from the highest quality steel, which provides not only an elegant appearance but also long-lasting durability. We offer the possibility of personalizing the color, size and additional options so that the doors perfectly match your needs."
+    },
+    "quality": {
+      "description": "See why our steel doors have earned customer recognition. Take advantage of our experience, professional service and wide range of offerings to improve the functionality, aesthetics and security of your home. Contact us today and our specialists will help you choose the perfect doors tailored to your expectations."
+    },
+    "catalog": {
+      "title": "Stalprodukt Door Catalog",
+      "openCatalog": "Open catalog"
+    }
+  },
+  "stalDoors": {
+    "title": "Doors with Slats"
+  },
+  "installations": {
+    "title": "Our Projects"
+  },
+  "about": {
+    "title": "Who Are We?",
+    "paragraph1": "Domex is a Polish company with many years of experience in the sale and installation of doors. From the very beginning, our goal has been to provide the highest quality products that not only meet but exceed our customers' expectations. We make sure that our doors are both aesthetic and functional, because we believe that every home deserves a solid and beautiful entrance.",
+    "paragraph2": "Our strength lies in people — a team of experienced specialists who approach each project with passion and commitment. Whether you need classic, modern, or more non-standard solutions, you will always find something for yourself at our place. We offer professional advice, which makes it easier for you to decide on the perfect doors.",
+    "paragraph3": "At Domex, we believe that doors are not only a furnishing element of a home — they are also a symbol of security, comfort and style. That is why we make every effort to ensure that our offer meets the needs of both individual customers and companies. Trust us, and we will create for you a space where you will feel at home."
+  },
+  "contact": {
+    "title": "Contact"
+  },
+  "footer": {
+    "products": "Products",
+    "company": "Company",
+    "partners": "Our Partners"
+  },
+  "common": {
+    "productNotFound": "Product not found.",
+    "phone": "+48 664 738 745",
+    "email": "robert-kiscinski@wp.pl"
+  },
+  "variants": {
+    "white": "White",
+    "goldenOak": "Golden Oak",
+    "ash": "Ash",
+    "alder": "Alder",
+    "walnut": "Walnut",
+    "darkWalnut": "Dark Walnut",
+    "wenge": "Wenge",
+    "cherry": "Cherry"
+  }
+}
