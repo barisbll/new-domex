@@ -46,6 +46,28 @@
     },
     "partners": {
       "title": "Nasi Partnerzy"
+    },
+    "whyUs": {
+      "title": "Dlaczego My?",
+      "subtitle": "Zaufanie, jakość i profesjonalizm w każdym projekcie",
+      "stat1Value": "500+",
+      "stat1Label": "Zrealizowanych montaży",
+      "stat2Value": "15+",
+      "stat2Label": "Lat doświadczenia",
+      "stat3Value": "100%",
+      "stat3Label": "Zadowolenia klientów",
+      "feature1Title": "Doświadczenie i Fachowość",
+      "feature1Desc": "Nasz zespół doświadczonych fachowców wnosi wieloletnie doświadczenie w branży do każdego projektu, zapewniając bezbłędną realizację od początku do końca.",
+      "feature2Title": "Renomowane Marki",
+      "feature2Desc": "Współpracujemy wyłącznie z certyfikowanymi, najwyższej klasy producentami drzwi, gwarantując trwałą jakość, wytrzymałość i elegancki design.",
+      "feature3Title": "Kompleksowa Obsługa",
+      "feature3Desc": "Od precyzyjnych pomiarów, przez dostawę i profesjonalny montaż, po obsługę posprzedażową — zajmujemy się wszystkim za Ciebie."
+    },
+    "serviceArea": {
+      "title": "Nasz Zasięg",
+      "description": "Z siedzibą w Ligocie Małej, z dumą obsługujemy klientów w zachodniej Polsce. Nasz zespół zapewnia profesjonalną sprzedaż, dostawę i montaż drzwi w całym regionie.",
+      "hq": "Ligota Mała (Siedziba)",
+      "cta": "Skontaktuj się z nami"
     }
   },
   "insideDoors": {

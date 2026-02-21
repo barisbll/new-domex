@@ -46,6 +46,28 @@
     },
     "partners": {
       "title": "Our Partners"
+    },
+    "whyUs": {
+      "title": "Why Work With Us",
+      "subtitle": "Trust, quality and professionalism in every project",
+      "stat1Value": "500+",
+      "stat1Label": "Completed Installations",
+      "stat2Value": "15+",
+      "stat2Label": "Years of Experience",
+      "stat3Value": "100%",
+      "stat3Label": "Customer Satisfaction",
+      "feature1Title": "Experience & Expertise",
+      "feature1Desc": "Our team of seasoned professionals brings years of industry knowledge to every project, ensuring flawless execution from start to finish.",
+      "feature2Title": "Premium Brands",
+      "feature2Desc": "We work exclusively with certified, top-tier door manufacturers to guarantee lasting quality, durability and elegant design.",
+      "feature3Title": "Complete Service",
+      "feature3Desc": "From precise measurements through delivery and professional installation to after-sales support — we handle everything for you."
+    },
+    "serviceArea": {
+      "title": "Our Service Area",
+      "description": "Based in Ligota Mala, we proudly serve customers across western Poland. Our team provides professional door sales, delivery and installation throughout the region.",
+      "hq": "Ligota Mala (HQ)",
+      "cta": "Contact us"
     }
   },
   "insideDoors": {
