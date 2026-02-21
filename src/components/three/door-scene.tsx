@@ -19,8 +19,8 @@ function CameraRig() {
   useFrame((state) => {
     // Subtle parallax -- camera shifts slightly based on mouse
     const cam = state.camera;
-    cam.position.x += (mouse.current.x * 0.3 - cam.position.x) * 0.05;
-    cam.position.y += (-mouse.current.y * 0.2 + 0.5 - cam.position.y) * 0.05;
+    cam.position.x += (mouse.current.x * 0.8 - cam.position.x) * 0.05;
+    cam.position.y += (-mouse.current.y * 0.5 + 0.5 - cam.position.y) * 0.05;
     cam.lookAt(0, 0, 0);
   });
 
@@ -54,6 +54,12 @@ export function DoorScene() {
   const [openAmount, setOpenAmount] = useState(0);
   const [isOpen, setIsOpen] = useState(false);
 
+  // Auto-open door 1.5 seconds after load
+  useEffect(() => {
+    const timer = setTimeout(() => setIsOpen(true), 1500);
+    return () => clearTimeout(timer);
+  }, []);
+
   const handleDoorClick = useCallback(() => {
     setIsOpen((prev) => !prev);
   }, []);
@@ -68,7 +74,7 @@ export function DoorScene() {
         const diff = target - prev;
         if (Math.abs(diff) < 0.005) return target;
         animFrame = requestAnimationFrame(animate);
-        return prev + diff * 0.06;
+        return prev + diff * 0.025;
       });
     };
 
@@ -80,8 +86,7 @@ export function DoorScene() {
     <Canvas
       camera={{ position: [0, 0.5, 6], fov: 45 }}
       style={{ width: "100%", height: "100%" }}
-      gl={{ antialias: true, alpha: false }}
-      onCreated={({ gl }) => gl.setClearColor("#FAFAF8")}
+      gl={{ antialias: true, alpha: true }}
     >
       <Suspense fallback={null}>
         <Scene openAmount={openAmount} onDoorClick={handleDoorClick} />
