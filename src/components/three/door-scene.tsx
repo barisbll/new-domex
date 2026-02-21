@@ -1,11 +1,10 @@
 "use client";
 
 import { Suspense, useRef, useEffect, useState } from "react";
-import { Canvas, useFrame, useThree } from "@react-three/fiber";
+import { Canvas, useFrame } from "@react-three/fiber";
 import { DoorModel } from "./door-model";
 
 function CameraRig() {
-  const { camera } = useThree();
   const mouse = useRef({ x: 0, y: 0 });
 
   useEffect(() => {
@@ -17,11 +16,12 @@ function CameraRig() {
     return () => window.removeEventListener("mousemove", handleMouseMove);
   }, []);
 
-  useFrame(() => {
+  useFrame((state) => {
     // Subtle parallax -- camera shifts slightly based on mouse
-    camera.position.x += (mouse.current.x * 0.3 - camera.position.x) * 0.05;
-    camera.position.y += (-mouse.current.y * 0.2 + 0.5 - camera.position.y) * 0.05;
-    camera.lookAt(0, 0, 0);
+    const cam = state.camera;
+    cam.position.x += (mouse.current.x * 0.3 - cam.position.x) * 0.05;
+    cam.position.y += (-mouse.current.y * 0.2 + 0.5 - cam.position.y) * 0.05;
+    cam.lookAt(0, 0, 0);
   });
 
   return null;

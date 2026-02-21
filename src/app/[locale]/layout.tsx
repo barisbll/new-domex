@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import { Navbar } from "@/components/layout/navbar";
 import { Footer } from "@/components/layout/footer";
+import { PageTransition } from "@/components/layout/page-transition";
 import type { Metadata } from "next";
 
 type Props = {
@@ -39,7 +40,9 @@ export default async function LocaleLayout({ children, params }: Props) {
   return (
     <NextIntlClientProvider locale={locale} messages={messages}>
       <Navbar />
-      <main className="min-h-screen">{children}</main>
+      <main className="min-h-screen">
+          <PageTransition>{children}</PageTransition>
+        </main>
       <Footer />
     </NextIntlClientProvider>
   );
